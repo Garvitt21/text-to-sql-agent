@@ -1,0 +1,22 @@
+:root { font-family: system-ui, sans-serif; color: #1c2230; background: #f5f6fa; }
+body { margin: 0; }
+main { max-width: 900px; margin: 0 auto; padding: 32px 16px 80px; }
+h1 { margin-bottom: 4px; }
+.muted { color: #6b7385; font-size: 14px; }
+form { display: flex; gap: 8px; margin: 20px 0 10px; }
+input { flex: 1; padding: 12px 14px; font-size: 16px; border: 1px solid #cdd2de; border-radius: 8px; }
+button { padding: 0 20px; font-size: 15px; border: 0; border-radius: 8px; background: #4f7cff; color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+.examples { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.chip { padding: 6px 12px; background: #e6ebff; color: #2b4bb8; font-size: 13px; }
+.card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.card h3 { margin-top: 0; }
+summary { cursor: pointer; font-weight: 600; font-size: 14px; margin: 8px 0; }
+pre { background: #161b2b; color: #d7e0ff; padding: 12px; border-radius: 8px; overflow-x: auto; white-space: pre-wrap; font-size: 13px; }
+.table-wrap { max-height: 360px; overflow: auto; margin-top: 12px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #eceef4; }
+th { position: sticky; top: 0; background: #fafbff; }
+.error { color: #c0272d; }
+.blocked { color: #9a6700; background: #fff8e1; padding: 10px 12px; border-radius: 8px; }
+.attempt { margin-bottom: 8px; }
